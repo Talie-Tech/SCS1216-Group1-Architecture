@@ -16,13 +16,13 @@
 
 | No. | Full Name                      | Registration Number    |
 | --- | ------------------------------ | ---------------------- |
-| 1   | Talithacumi Mtisi              | &#x20;&#x20;N02645654A |
-| 2   | Schellsmdt Kufahakutizwi&#x20; | N02646109W             |
+| 1   | Talithacumi Mtisi              | N02645654A             |
+| 2   | Schellsmdt Kufahakutizwi       | N02646109W             |
 | 3   | ⁠Lebohang Mpofu                 | N02640908L             |
 | 4   | Sibanda Franklin W             | N02647811V             |
 | 5   | Wayne Mupondi                  | N02641897P             |
 | 6   | Stacey Chikombero              | N02645148W             |
-| 7   | Junior Fransico                | &#x20;N02640875G       |
+| 7   | Junior Fransico                | N02640875G             |
 | 8   | Kenneth Chipwana               | N02640799R             |
 | 9   | Thabo Ncube                    | N02649353W             |
 | 10  | Nicholas T Dube                | N02642329A             |
@@ -31,6 +31,7 @@
 | 13  | ⁠Tafadzwanashe Masango          | N02645176T             |
 | 14  | Unalirona Dlomo                | N02641681Q             |
 | 15  | Nicole Mutezo                  | N02642842W             |
+| 16  | Leon Gonhi                     | N026435162X            |
 
 ## &#x20;Research Question
 
