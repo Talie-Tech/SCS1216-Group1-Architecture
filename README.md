@@ -31,7 +31,7 @@
 | 13  | ⁠Tafadzwanashe Masango          | N02645176T             |
 | 14  | Unalirona Dlomo                | N02641681Q             |
 | 15  | Nicole Mutezo                  | N02642842W             |
-| 16  | Leon Gonhi                     | N026435162X            |
+| 16  | Leon Gonhi                     | N02643516X            |
 
 ## &#x20;Research Question
 
