@@ -54,6 +54,8 @@ Data Team
 
 •	Nicholas T Dube
 
+• Leon Gonhi
+
 Responsibilities:
 
 •	Find a suitable public dataset collected in 2021 or later.
