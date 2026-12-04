@@ -3,9 +3,13 @@
 ## Project Title: One Instruction Set, Two Machines
 
 **Organisation:** ZIMSTAT
+
 **Institution:** National University of Science and Technology (NUST)
+
 **Department:** Computer Science
+
 **Course:** SCS 1216 Computer Architecture and Organisation
+
 **Group:** 1
 
 ## 1. Group Members
